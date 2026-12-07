@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "整理资料/认知工程（中文译稿）.md",
+                "file": "思考整理/把游戏分发当成一种玩法设计.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "认知工程（中文译稿）"
+              "title": "把游戏分发当成一种玩法设计"
             }
           }
         ],
@@ -217,7 +217,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 473.5
+    "width": 852.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,11 +234,36 @@
   },
   "active": "b9c7d168dff54d16",
   "lastOpenFiles": [
-    "整理资料/叙事乐高 - Ken Levine GDC 2014 演讲整理.md",
-    "整理资料/模拟人生 涌现式叙事技巧.md",
-    "整理资料/打造艾迪芬奇记忆的30套操控方案.md",
-    "整理资料/认知工程（中文译稿）.md",
-    "整理资料/回顾 rPlace.md",
+    "见闻资料/艾伦·凯：预测未来（Predicting The Future）.md",
+    "思考整理/把游戏分发当成一种玩法设计.md",
+    "思考整理/思考的几种编码方式.md",
+    "快速思考/只要是跟人相关的，就会有周期.md",
+    "快速思考/模仿是多人游戏的关键.md",
+    "快速思考/链接不同的人群的方法.md",
+    "快速思考/把游戏视作一种传递信息的手段.md",
+    "快速思考/天道，人道，塔勒布.md",
+    "快速思考/装置艺术是一种过度.md",
+    "快速思考/改变环境的玩法才是下个世代最需要的内容.md",
+    "快速思考/对人的分类是愚蠢的，分类是有效的.md",
+    "快速思考/复述别人的观点会让同样知道该观点的人变得讨厌，要利用别人的观点来创造自己的观点.md",
+    "快速思考/设计者才是未来.md",
+    "快速思考/思考逻辑的编码系统.md",
+    "快速思考/分类可能确实是个坏主意.md",
+    "快速思考/一个好的想法如何得来的？.md",
+    "快速思考/陈天桥和达里奥都进行了大量的脑部研究.md",
+    "快速思考/起心动念的方法论.md",
+    "快速思考/真正的约束可能不是人心的速度，而是信任的建立速度。.md",
+    "快速思考/构建系统的一个好处是什么东西都自动来了.md",
+    "快速思考/半格结构更适合战略游戏的地格设计.md",
+    "快速思考/游戏中信息的暴露.md",
+    "快速思考/数学作为一种思考心智.md",
+    "快速思考/塔勒布的选择模式其实也是横井军平的选择模式.md",
+    "快速思考/游戏的本质是互动.md",
+    "快速思考/有些事情只是观点比较吸引人.md",
+    "思考整理/把游戏分发当成一种玩法设计.md.tmp.30608.1796566611582",
+    "快速思考/游戏的本质是互动.md.tmp.30608.1796566610119",
+    "output/pdf/认知工程（中文译稿）.pdf",
+    "output/pdf/Generative Agents（斯坦福小镇）中文版·摘要与术语校订.pdf",
     "整理资料/attachments/认知工程/desktop.ini",
     "整理资料/attachments/认知工程/fridge.png",
     "整理资料/attachments/认知工程/figure-3-3.png",
@@ -247,11 +272,6 @@
     "整理资料/attachments/认知工程/conceptual-models.png",
     "整理资料/attachments/认知工程/figure-3-1.png",
     "整理资料/attachments/认知工程",
-    "整理资料/火焰纹章历代记.md",
-    "整理资料/动物森友会 城市大家庭｜岩田聪开发者访谈.md",
-    "整理资料/动物森友会｜给自由游玩的地方立一块路标.md",
-    "insight.md",
-    "思考整理/把游戏分发当成一种玩法设计.md",
     "tmp/pdfs/cognitive-engineering-zh/refine.py",
     "tmp/pdfs/cognitive-engineering-zh/proof-sheet-03.png",
     "tmp/pdfs/cognitive-engineering-zh/proof-sheet-02.png",
@@ -259,26 +279,6 @@
     "tmp/pdfs/cognitive-engineering-zh/proof-18.png",
     "tmp/pdfs/cognitive-engineering-zh/__pycache__/compose.cpython-312.pyc",
     "tmp/pdfs/cognitive-engineering-zh/__pycache__",
-    "tmp/pdfs/cognitive-engineering-zh/verify.py",
-    "output/pdf/认知工程（中文译稿）.pdf",
-    "tmp/pdfs/cognitive-engineering-zh/compose.py",
-    "tmp/pdfs/cognitive-engineering-zh/04.txt",
-    "tmp/pdfs/cognitive-engineering-zh/03.txt",
-    "Clippings/Looking Back at rPlace.md",
-    "见闻资料/六个半的设计哲学 from Alex.md",
-    "Clippings/Creating the 30 different control schemes of Edith Finch.md",
-    "见闻资料/《伊迪丝芬奇的记忆》和站在它背后的那个人.md",
-    "思考整理/当智能不再稀缺——三篇文章的跨时空对话.md",
-    "思考整理/游戏设计原则体系.md",
-    "思考整理/无限银河大酒店.md",
-    "思考整理/不同入口，共同核心.md",
-    "思考整理/什么是好想法——想法质量分层框架.md",
-    "快速思考/AAA游戏也是一种OB游戏.md",
-    "思考整理/玩家动机分层框架.md",
-    "思考整理/六西格玛与AI及人文学科.md",
-    "日常洞察/洞察-2026-06-01-1.md",
-    "AI流程处理技巧/视频字幕整理优化Skill.md",
-    "AI流程处理技巧/Claudian Skill 触发方式备忘.md",
-    "资料及书影音笔记/俗世奇人全本：全三册.md"
+    "tmp/pdfs/cognitive-engineering-zh/verify.py"
   ]
 }

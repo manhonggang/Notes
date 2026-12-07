@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796564126470-gikp11vrd",
+  "providerId": "claude",
+  "title": "Examine link between Taleb and Yokoi",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796564126471,
+  "updatedAt": 1796566283307,
+  "lastResponseAt": 1796564242678,
+  "sessionId": "7ab9e965-4f55-439c-bb38-4ca5073e8811",
+  "providerState": {
+    "providerSessionId": "7ab9e965-4f55-439c-bb38-4ca5073e8811"
+  },
+  "currentNote": "快速思考/塔勒布的选择模式其实也是横井军平的选择模式.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 2614,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 33408,
+    "contextWindow": 200000,
+    "contextTokens": 36022,
+    "percentage": 18,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796566338729-3xbn9004p",
+  "providerId": "claude",
+  "title": "分析互动的本质与游戏分发设计",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796566338729,
+  "updatedAt": 1796566615946,
+  "lastResponseAt": 1796566615946,
+  "sessionId": "6e40dd66-33b1-4be6-a67a-68f0579f4bcf",
+  "providerState": {
+    "providerSessionId": "6e40dd66-33b1-4be6-a67a-68f0579f4bcf"
+  },
+  "currentNote": "思考整理/把游戏分发当成一种玩法设计.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 3722,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 34048,
+    "contextWindow": 200000,
+    "contextTokens": 37770,
+    "percentage": 19,
+    "contextWindowIsAuthoritative": true
+  }
+}
