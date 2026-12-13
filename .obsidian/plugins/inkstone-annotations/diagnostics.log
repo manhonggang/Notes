@@ -1,0 +1,94 @@
+2026-12-13T13:37:49.851Z {"event":"loaded","version":"1.2.7","toolbar":true}
+2026-12-13T13:37:52.262Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T13:38:26.492Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:38:32.121Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:38:36.584Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T13:38:45.703Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:38:59.483Z {"event":"toolbar-capture-failed","mode":"source","message":"第 2034 行：选区含有 Markdown 或 HTML 格式，请只选择普通文字。"}
+2026-12-13T13:39:15.342Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:39:21.639Z {"event":"toolbar-capture-failed","mode":"source","message":"第 2036 行：选区含有 Markdown 或 HTML 格式，请只选择普通文字。"}
+2026-12-13T13:39:21.938Z {"event":"toolbar-capture-failed","mode":"source","message":"第 2034 行：选区含有 Markdown 或 HTML 格式，请只选择普通文字。"}
+2026-12-13T13:39:25.658Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:51:10.367Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T13:59:52.117Z {"event":"loaded","version":"1.2.10","toolbar":true}
+2026-12-13T14:00:21.137Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:00:28.550Z {"event":"toolbar-capture-failed","mode":"source","message":"请先选择需要标注的文字。"}
+2026-12-13T14:02:38.968Z {"event":"toolbar-capture-failed","mode":"preview","message":"第 2608 行：选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:02:47.280Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:02:55.346Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:07.095Z {"event":"toolbar-capture-failed","mode":"preview","message":"第 2622 行：选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:15.586Z {"event":"toolbar-capture-failed","mode":"preview","message":"第 2620 行：选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:18.064Z {"event":"toolbar-capture-failed","mode":"preview","message":"第 2624 行：选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:21.363Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:27.840Z {"event":"toolbar-capture-failed","mode":"source","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:40.753Z {"event":"toolbar-capture-failed","mode":"source","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:46.242Z {"event":"toolbar-capture-failed","mode":"preview","message":"请只选择同一段中的普通文字。"}
+2026-12-13T14:03:47.381Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:03:53.593Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:04:01.665Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:04:06.862Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:04:22.811Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:04:44.668Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区位于暂不支持的 HTML 元素内，请改选 HTML 外的正文文字，或先简化这段 HTML。"}
+2026-12-13T14:10:45.857Z {"event":"loaded","version":"1.2.11","toolbar":true}
+2026-12-13T14:11:08.267Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:11:23.603Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:11:50.069Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:12:54.262Z {"event":"toolbar-capture-failed","mode":"preview","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:23:28.873Z {"event":"loaded","version":"1.2.12","toolbar":true}
+2026-12-13T14:24:11.000Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:24:11.652Z {"event":"toolbar-capture-failed","mode":"preview","message":"第 2634 行：选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:24:17.641Z {"event":"toolbar-capture-failed","mode":"preview","message":"笔记正在更新，请重新选择文字后标注。"}
+2026-12-13T14:24:23.762Z {"event":"toolbar-capture-failed","mode":"preview","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:24:23.975Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:24:42.747Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:24:47.915Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:25:11.521Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:25:38.294Z {"event":"toolbar-capture-failed","mode":"preview","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:34:11.778Z {"event":"loaded","version":"1.2.13","toolbar":true}
+2026-12-13T14:35:01.011Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"第 2634 行：选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:35:54.469Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:36:00.627Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:36:16.828Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:36:22.224Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:36:36.647Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"第 2648 行：选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:36:43.604Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:38:13.783Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:38:19.279Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:39:40.057Z {"event":"loaded","version":"1.2.13","toolbar":true}
+2026-12-13T14:40:14.014Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"此选区含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:41:09.749Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"第 2648 行：选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:52:04.116Z {"event":"loaded","version":"1.2.14","toolbar":true}
+2026-12-13T14:52:35.736Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:52:42.356Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:52:48.347Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:53:04.388Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:53:09.766Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:53:14.800Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:53:20.070Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:53:40.294Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T14:54:34.552Z {"event":"toolbar-capture-failed","mode":"preview","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"此段含有复杂格式，请切换到编辑视图标注。"}
+2026-12-13T14:54:49.767Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T15:00:55.154Z {"event":"loaded","version":"1.2.15","toolbar":true}
+2026-12-13T15:01:09.622Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:01:15.204Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:01:24.645Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:01:35.078Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T15:01:40.111Z {"event":"toolbar-capture-failed","mode":"source","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"选区包含 HTML 标签或属性，请只选择标签外的正文文字。"}
+2026-12-13T15:01:50.745Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:02:08.132Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:02:22.327Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:02:41.278Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:02:54.491Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:06:11.657Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"嵌入笔记中的标注请先打开原笔记后编辑。"}
+2026-12-13T15:06:25.489Z {"event":"loaded","version":"1.2.16","toolbar":true}
+2026-12-13T15:06:34.829Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:06:40.708Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:06:55.917Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:07:01.579Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:11:10.605Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:11:27.727Z {"event":"loaded","version":"1.2.18","toolbar":true}
+2026-12-13T15:11:35.937Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","markText":"所有游戏都有规则，那么电子游戏有规则也就说得通了。电子游戏的规则究竟是什么？其中一种回答是：电子游戏的规则就是构成游戏的","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:11:37.795Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","markText":"在《定义游戏》一章里，我们考察了电子游戏的特有品质。在本章里，我们单独来看电子游戏的形式系统，看看我们的三层规则模型如何适用。","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:11:43.841Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","markText":"成电子游戏的大部分乃至全部程序代","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:12:08.126Z {"event":"mark-click-failed","filePath":"见闻资料/Rules of Play/Rules-of-Play-中文校对本.md","markText":"在《定义游戏》一章里，我们考察了电子游戏的特有品质。在本章里，我们单独来看电子游戏的形式系统，看看我们的三层规则模型如何适用。","message":"标注尚未就绪，请稍等一秒再点，或重新打开笔记。"}
+2026-12-13T15:23:37.778Z {"event":"loaded","version":"1.2.19","toolbar":true}

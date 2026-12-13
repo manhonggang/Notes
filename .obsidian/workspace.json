@@ -8,38 +8,14 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b9c7d168dff54d16",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "快速思考/当我们在思考时，脑子里是图还是字？.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "当我们在思考时，脑子里是图还是字？"
-            }
-          },
-          {
             "id": "4fb92979728a6d19",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "资料及书影音笔记/科学迷宫里的顽童与大师：赫伯特·西蒙自传.md",
-                "mode": "source",
-                "source": false,
+                "file": "见闻资料/Rules of Play/Rules-of-Play-中文校对本.md",
+                "mode": "preview",
+                "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -52,11 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "科学迷宫里的顽童与大师：赫伯特·西蒙自传"
+              "title": "Rules-of-Play-中文校对本"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -120,7 +95,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "见闻资料/艾伦·凯：预测未来（Predicting The Future）.md",
+                "file": "见闻资料/Rules of Play/Rules-of-Play-中文校对本.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -129,11 +104,12 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 350.8333435058594
+    "width": 474.16668701171875
   },
   "right": {
     "id": "f291d45eebc45c00",
@@ -206,7 +182,7 @@
             }
           },
           {
-            "id": "058de5c5cfee8655",
+            "id": "f533cbbb08988297",
             "type": "leaf",
             "state": {
               "type": "claudian-view",
@@ -215,33 +191,39 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1796656279767-3ro5guj",
+                      "tabId": "tab-1797152966025-fq2jv65",
                       "conversationId": null,
                       "draftModel": "haiku",
                       "providerId": "claude"
-                    },
-                    {
-                      "tabId": "tab-1796657344556-bwwfw50",
-                      "conversationId": "conv-1797081150605-z9m8hk8lk"
                     }
                   ],
-                  "activeTabId": "tab-1796656279767-3ro5guj",
+                  "activeTabId": "tab-1797152966025-fq2jv65",
                   "expandedTitleTabIds": [
-                    "tab-1796656279767-3ro5guj",
-                    "tab-1796657344556-bwwfw50"
+                    "tab-1797152966025-fq2jv65"
                   ]
                 }
               },
               "icon": "bot",
               "title": "Claudian"
             }
+          },
+          {
+            "id": "ce01fe8d2a3c0d8d",
+            "type": "leaf",
+            "state": {
+              "type": "inkstone-annotations-list",
+              "state": {},
+              "icon": "highlighter",
+              "title": "当前笔记标注"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 602.1666259765625
+    "width": 602.1666259765625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -253,56 +235,58 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "workspaces:管理工作区布局": false,
+      "inkstone-annotations:墨读：标注与想法": false,
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "4daf693b1d52210a",
+  "active": "4fb92979728a6d19",
   "lastOpenFiles": [
-    "资料及书影音笔记/糖果传奇听证会zh.md",
-    "资料及书影音笔记/TED 演讲的力量.md",
-    "insight.md",
-    "Clippings/米哈游CEO蔡浩宇谈《崩坏学院2》：做自己喜欢的游戏.md",
-    "Clippings/The Goddess of Everything Else.md",
-    "Clippings/Oral evidence - Immersive and addictive technologies - 26 Jun 2019.md",
-    "快速思考/游戏的商业化是一门隐学.md",
+    "墨读摘录汇总.md",
+    "见闻资料/Rules of Play/Rules-of-Play-中文校对本.md",
+    "见闻资料/Rules of Play/Rules-of-Play-校对报告.md",
+    "见闻资料/『只读经典』思考的技术与艺术（原“学会思考”）.md",
+    "快速思考/当我们在思考时，脑子里是图还是字？.md",
+    "见闻资料/思维工具 — 知识工程与专家系统.md",
+    "见闻资料/王川 出钱最多者的视角，才是上帝视角.md",
+    "见闻资料/Dario Amodei — 慈爱机器.md",
+    "见闻资料/耦合与内聚 - 软件工程.md",
+    "见闻资料/《生化奇兵》中的叙事与玩法失调.md",
+    "见闻资料/Nick-Land-黑暗启蒙（中文版）.md",
+    "见闻资料/公民凯恩与游戏的成年礼.md",
+    "见闻资料/RPG啊，你向何处去？——从日美五大新RPG谈类型变革.md",
+    "见闻资料/中产阶级家庭子女如何继续保持优势并超越父辈的财富积累？ - 骨瘦如柴姚日月 的回答.md",
+    "见闻资料/当VC说「不」.md",
+    "见闻资料/Rules of Play/Rules-of-Play-章节结构与核心概念笔记.md",
+    "好问题/赛博朋克时代，还有什么是值得敬畏的？.md",
     "快速思考/智力的集中和资本的集中.md",
-    "见闻资料/AI已经这么厉害了，人类还有学习的必要吗？ - 北冥有鱼 的回答.md",
-    "快速思考/【故事原型】关系不能被替代.md",
-    "快速思考/【故事原型】量子设计引擎.md",
+    "快速思考/临时起意的玩.md",
+    "见闻资料/Rules of Play（玩乐之道）-第14章：从涌现系统看游戏 - 知乎.md",
+    "见闻资料/《伊迪丝芬奇的记忆》和站在它背后的那个人.md",
+    "见闻资料/Rules of Play/images/v2-1ccedc2095ae72a9d738f57d887cc498_r.jpg",
+    "见闻资料/Rules of Play/images/v2-1ec97dc47370efb4a115b162e6df48cc_1440w.jpg",
+    "见闻资料/Rules of Play/images/v2-146561bd3b1edeabb6758d903446f2ef_r.jpg",
+    "见闻资料/Rules of Play/images/v2-1495d16ed5012f6380220aa94357ade5_r.jpg",
+    "见闻资料/Rules of Play/images/v2-1894a664a0592b5b28f126ab008d50f1_1440w.jpg",
+    "见闻资料/Rules of Play/images/v2-1ecd43794ac7c9026272e00fc7536653_1440w.jpg",
+    "见闻资料/Rules of Play/images/v2-1f2b8d619afda3df69f5bd517fd6e591_1440w.jpg",
+    "见闻资料/Rules of Play/images/v2-47f20c7f5b1bcf7afef34c906179ab29_r.jpg",
+    "见闻资料/Rules of Play/images/v2-4af54c2da92533eb40ae7938705b1657_r.jpg",
+    "见闻资料/Rules of Play/images/v2-32e0dec37873c724f8275f7d44bee6b2_1440w.jpg",
+    "见闻资料/Rules of Play/images",
+    "见闻资料/Rules of Play",
     "output/pdf/认知工程（中文译稿）.pdf",
-    "整理资料/钢铁、蒸汽与无限心智.md",
-    "整理资料/attachments/认知工程/figure-3-1.png",
-    "整理资料/attachments/认知工程/figure-3-2.png",
-    "整理资料/attachments/认知工程/figure-3-3.png",
-    "整理资料/attachments/认知工程/conceptual-models.png",
-    "整理资料/attachments/10_steam_factory.jpeg",
-    "整理资料/attachments/6_red_flag_act.jpeg",
-    "整理资料/attachments/8_woolworth.jpeg",
-    "整理资料/attachments/9_waterwheel.jpeg",
-    "整理资料/耦合与内聚.md",
-    "整理资料/认知工程（中文译稿）.md",
-    "Clippings/Narrative Legos with Ken Levine - GDC 2014.md",
-    "Clippings/Dario Amodei —— Anthropic CEO 播客  In Good Company  挪威央行投资管理公司.md",
-    "Clippings/Dario Amodei - CEO of Anthropic  Podcast  In Good Company  Norges Bank Investment Management.md",
-    "Clippings/Creating the 30 different control schemes of Edith Finch.md",
-    "Clippings/Looking Back at rPlace.md",
-    "Clippings/万物之女神.md",
-    "快速思考/【玩法原型】妙妙酒店.md",
-    "快速思考/【故事原型】为虎作伥.md",
-    "思考整理/什么是好想法——想法质量分层框架.md",
-    "思考整理/当智能不再稀缺——三篇文章的跨时空对话.md",
-    "思考整理/心契——赛博朋克武侠故事构思（第二稿）.md",
-    "思考整理/竹中客——赛博朋克武侠故事构思.md",
+    "资料及书影音笔记/糖果传奇听证会zh.md",
+    "资料及书影音笔记/米哈游CEO蔡浩宇谈《崩坏学院2》：做自己喜欢的游戏.md",
+    "资料及书影音笔记/爆款小游戏《打个螺丝》如何立项调优？一款2D打螺丝凭啥能火600天？.md",
+    "资料及书影音笔记/科学迷宫里的顽童与大师：赫伯特·西蒙自传.md",
+    "资料及书影音笔记/俗世奇人全本：全三册.md",
+    "未命名.canvas",
     "output/pdf/Generative Agents（斯坦福小镇）中文版·摘要与术语校订.pdf",
     "日常洞察/洞察索引.md.tmp.31168.1797081428127",
     "日常洞察/洞察-2026-12-12-1.md.tmp.31168.1797081412031",
-    "整理资料/attachments/认知工程/figure-3-4.png",
     "思考整理/把游戏分发当成一种玩法设计.md.tmp.30608.1796566611582",
     "快速思考/游戏的本质是互动.md.tmp.30608.1796566610119",
     "整理资料/attachments/认知工程/desktop.ini",
-    "整理资料/attachments/认知工程/fridge.png",
-    "整理资料/attachments/认知工程",
-    "tmp/pdfs/cognitive-engineering-zh/refine.py",
-    "tmp/pdfs/cognitive-engineering-zh/__pycache__/compose.cpython-312.pyc"
+    "整理资料/attachments/认知工程"
   ]
 }
