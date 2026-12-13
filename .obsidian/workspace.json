@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "见闻资料/艾伦·凯：预测未来（Predicting The Future）.md",
+                "file": "快速思考/当我们在思考时，脑子里是图还是字？.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +28,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "艾伦·凯：预测未来（Predicting The Future）"
+              "title": "当我们在思考时，脑子里是图还是字？"
+            }
+          },
+          {
+            "id": "4fb92979728a6d19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "快速思考/【故事原型】量子设计引擎.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "【故事原型】量子设计引擎"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -197,13 +222,10 @@
                     },
                     {
                       "tabId": "tab-1796657344556-bwwfw50",
-                      "conversationId": null,
-                      "draftModel": "haiku",
-                      "providerId": "claude",
-                      "preview": true
+                      "conversationId": "conv-1797081150605-z9m8hk8lk"
                     }
                   ],
-                  "activeTabId": "tab-1796657344556-bwwfw50",
+                  "activeTabId": "tab-1796656279767-3ro5guj",
                   "expandedTitleTabIds": [
                     "tab-1796656279767-3ro5guj",
                     "tab-1796657344556-bwwfw50"
@@ -219,7 +241,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 852.1666259765625
+    "width": 602.1666259765625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,40 +256,42 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "b9c7d168dff54d16",
+  "active": "4fb92979728a6d19",
   "lastOpenFiles": [
-    "思考整理/把游戏分发当成一种玩法设计.md",
-    "整理资料/叙事乐高 - Ken Levine GDC 2014 演讲整理.md",
-    "整理资料/耦合与内聚.md",
+    "快速思考/【故事原型】关系不能被替代.md",
+    "快速思考/【玩法原型】妙妙酒店.md",
+    "快速思考/【故事原型】为虎作伥.md",
+    "思考整理/什么是好想法——想法质量分层框架.md",
+    "思考整理/当智能不再稀缺——三篇文章的跨时空对话.md",
+    "思考整理/心契——赛博朋克武侠故事构思（第二稿）.md",
+    "思考整理/竹中客——赛博朋克武侠故事构思.md",
+    "思考整理/悬楼——赛博朋克武侠故事构思（第三稿）.md",
+    "思考整理/脏与空——赛博朋克与胡金铨美学的冲突.md",
+    "整理资料/动物森友会｜给自由游玩的地方立一块路标.md",
+    "思考整理/赛博朋克武侠——胡金铨的遗产与设计框架.md",
+    "思考整理/赛博朋克武侠——三套玩法设计.md",
+    "思考整理/玩家动机分层框架.md",
+    "快速思考/智力的集中和资本的集中.md",
+    "快速思考/当我们在思考时，脑子里是图还是字？.md",
+    "资料及书影音笔记/科学迷宫里的顽童与大师：赫伯特·西蒙自传.md",
+    "快速思考/起心动念的方法论.md",
+    "见闻资料/你们怎么看勇哥餐饮的那些神人？ - 骨瘦如柴姚日月 的回答.md",
+    "资料及书影音笔记/俗世奇人全本：全三册.md",
+    "资料及书影音笔记/爆款小游戏《打个螺丝》如何立项调优？一款2D打螺丝凭啥能火600天？.md",
+    "思考整理/游戏设计原则体系.md",
+    "思考整理/战斗中的变化.md",
+    "思考整理/六西格玛与AI及人文学科.md",
+    "整理资料/回顾 rPlace.md",
+    "整理资料/认知工程（中文译稿）.md",
+    "见闻资料/Rules of Play（玩乐之道）-第14章：从涌现系统看游戏 - 知乎.md",
+    "output/pdf/Generative Agents（斯坦福小镇）中文版·摘要与术语校订.pdf",
+    "output/pdf/认知工程（中文译稿）.pdf",
+    "日常洞察/洞察索引.md.tmp.31168.1797081428127",
+    "日常洞察/洞察-2026-12-12-1.md.tmp.31168.1797081412031",
     "整理资料/attachments/认知工程/figure-3-4.png",
     "整理资料/attachments/认知工程/figure-3-3.png",
-    "整理资料/认知工程（中文译稿）.md",
-    "整理资料/回顾 rPlace.md",
-    "整理资料/目的性颤抖.md",
-    "整理资料/RimWorld 反直觉荒谬与不可能的游戏设计方法.md",
-    "见闻资料/艾伦·凯：预测未来（Predicting The Future）.md",
-    "资料及书影音笔记/爆款小游戏《打个螺丝》如何立项调优？一款2D打螺丝凭啥能火600天？.md",
-    "思考整理/当智能不再稀缺——三篇文章的跨时空对话.md",
-    "output/pdf/认知工程（中文译稿）.pdf",
-    "思考整理/思考的几种编码方式.md",
-    "快速思考/只要是跟人相关的，就会有周期.md",
-    "快速思考/模仿是多人游戏的关键.md",
-    "快速思考/链接不同的人群的方法.md",
-    "快速思考/把游戏视作一种传递信息的手段.md",
-    "快速思考/天道，人道，塔勒布.md",
-    "快速思考/装置艺术是一种过度.md",
-    "快速思考/改变环境的玩法才是下个世代最需要的内容.md",
-    "快速思考/对人的分类是愚蠢的，分类是有效的.md",
-    "快速思考/复述别人的观点会让同样知道该观点的人变得讨厌，要利用别人的观点来创造自己的观点.md",
-    "快速思考/设计者才是未来.md",
-    "快速思考/思考逻辑的编码系统.md",
-    "快速思考/分类可能确实是个坏主意.md",
-    "快速思考/一个好的想法如何得来的？.md",
-    "快速思考/陈天桥和达里奥都进行了大量的脑部研究.md",
-    "快速思考/起心动念的方法论.md",
     "思考整理/把游戏分发当成一种玩法设计.md.tmp.30608.1796566611582",
     "快速思考/游戏的本质是互动.md.tmp.30608.1796566610119",
-    "output/pdf/Generative Agents（斯坦福小镇）中文版·摘要与术语校订.pdf",
     "整理资料/attachments/认知工程/desktop.ini",
     "整理资料/attachments/认知工程/fridge.png",
     "整理资料/attachments/认知工程/figure-3-2.png",
@@ -279,8 +303,6 @@
     "tmp/pdfs/cognitive-engineering-zh/proof-sheet-02.png",
     "tmp/pdfs/cognitive-engineering-zh/proof-sheet-01.png",
     "tmp/pdfs/cognitive-engineering-zh/proof-18.png",
-    "tmp/pdfs/cognitive-engineering-zh/__pycache__/compose.cpython-312.pyc",
-    "tmp/pdfs/cognitive-engineering-zh/__pycache__",
-    "tmp/pdfs/cognitive-engineering-zh/verify.py"
+    "tmp/pdfs/cognitive-engineering-zh/__pycache__/compose.cpython-312.pyc"
   ]
 }
